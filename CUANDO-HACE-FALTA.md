@@ -4,24 +4,9 @@
 > apps no guardan copia: se baja cuando `METODO-COMUN.md` lo dice y se lee solo el apartado que
 > nombra. Si algo de aquí choca con `METODO-COMUN.md`, manda `METODO-COMUN.md`.
 
-## 1. La pasada larga (`METODO-COMUN.md` 5.1)
+## 1. La pasada larga
 
-Solo para las apps cuya última pasada completa, en `docs/PASADA-DIARIA.md`, tardó más de 10
-minutos. La frontera se mira siempre con la última medida.
-
-- **Al empezar la sesión** (paso 5 del apartado 1), si la fecha apuntada no es la de hoy (hora de
-  Madrid), se hace la pasada completa sobre `main` recién bajado, antes de tocar el código de la
-  fila, y se apunta el resultado en `docs/PASADA-DIARIA.md`.
-- Si una prueba falla, se repite a solas. Si a solas pasa, es fallo de carga: se apunta en una
-  línea y no cuenta. Si también falla, se añade la fila «Arreglar la prueba <nombre>, que falla en
-  la pasada diaria del <fecha>» encima de todas las PENDIENTE y DEVUELTA, la fila que se había
-  marcado vuelve a PENDIENTE y esta sesión trabaja la del arreglo.
-- Durante la fila, solo las pruebas de lo tocado y las fijas que obligue `CLAUDE.md`; no se repite
-  la pasada completa antes de subir. Si la sesión hace varias filas seguidas, una sola pasada, al
-  principio. Si en el día no se lanza ninguna fila, no hay pasada.
-- El resultado («Pasada completa del día: <minutos> min, <sin fallos | con N fallos, arreglo
-  apuntado el primero>.») va en la nota de la fila y en `docs/PASADA-DIARIA.md`, no en el mensaje
-  final, que es solo la frase de `METODO-COMUN.md` 6.8; las demás filas no la mencionan.
+Pasó a `METODO-COMUN.md` 5.1 el 4-dic-2026, para que todas las sesiones la lean.
 
 ## 2. Reducir la cola y el resumen (`METODO-COMUN.md` 5.5)
 

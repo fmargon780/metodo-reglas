@@ -6,7 +6,7 @@ Reglas comunes que sigue Claude Code en todas las apps de `fmargon780`.
 - `comprueba-cola.js` comprueba que `docs/COLA.md` de una app está escrita como manda el
   apartado 7 de ese fichero. Las apps no guardan copia: lo bajan y lo pasan antes de subir un
   cambio de la cola (apartado 5.6). Sus pruebas: `node comprueba-cola.test.js`.
-- `CUANDO-HACE-FALTA.md` guarda lo que solo se necesita a veces (la pasada larga, reducir la cola,
+- `CUANDO-HACE-FALTA.md` guarda lo que solo se necesita a veces (reducir la cola,
   el tercer arreglo del mismo fallo). Las apps no
   guardan copia: lo bajan cuando `METODO-COMUN.md` lo dice.
 - Cada app guarda una copia en `docs/METODO-COMUN.md` y la pone al día sola al empezar cada tarea
